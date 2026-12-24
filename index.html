@@ -96,7 +96,7 @@
     <header>
       <h1>Azm Ali</h1>
       <p class="subtitle">
-        BS Computer Science Student at University of Education, Lahore · Building full-stack web apps, ML forecasting pipelines, and RAG-powered tools.
+        BS Computer Science Student at University of Education, Lahore · Building Python based projecys, ML forecasting pipelines, and RAG-powered tools.
       </p>
      <nav class="links">
         <a href="https://github.com/manutdazm10-dev" target="_blank" rel="noopener">GitHub</a>
@@ -133,7 +133,38 @@
         <span class="tag">Notes</span>
       </div>
     </section>
+<section id="contact">
+   <h2>Get in Touch</h2>
+   <div class="card">
+     <form name="contact" method="POST" data-netlify="true" style="display: flex; flex-direction: column; gap: 0.75rem;">
+       <input type="hidden" name="form-name" value="contact" />
 
+       <div>
+         <label for="name" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Name</label>
+         <input id="name" type="text" name="name" required placeholder="Your name"
+           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
+       </div>
+
+       <div>
+         <label for="email" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Email</label>
+         <input id="email" type="email" name="email" required placeholder="you@example.com"
+           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
+       </div>
+
+       <div>
+         <label for="message" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Message</label>
+         <textarea id="message" name="message" rows="4" required placeholder="What would you like to build or discuss?"
+           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem; resize:vertical;"></textarea>
+       </div>
+
+       <button type="submit"
+         style="align-self:flex-start; background:var(--accent); color:#FFFFFF; border:none; padding:0.6rem 1.2rem; border-radius:6px; font-family:inherit; font-size:0.9rem; font-weight:600; cursor:pointer;">
+         Send Message
+       </button>
+     </form>
+   </div>
+ </section>
+    
     <footer>
       <p>© 2026 Azm Ali · Lahore, Pakistan</p>
     </footer>
