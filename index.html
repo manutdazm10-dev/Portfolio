@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azm Ali — Software & ML Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text-primary: #18181B;
+      --text-secondary: #27272A;
+      --accent: #2563EB;
+      --border: #E4E4E7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+    }
+
+    .container { max-width: 780px; margin: 0 auto; }
+
+    h1, h2, h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    header { padding: 3rem 0 2rem; border-bottom: 1px solid var(--border); }
+    header h1 { font-size: 2.25rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .subtitle { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.5rem; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .links a {
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-primary);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    .links a.primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .links a.primary:hover { opacity: 0.92; color: #FFFFFF; }
+
+    section { padding: 2.25rem 0; border-bottom: 1px solid var(--border); }
+    section:last-of-type { border-bottom: none; }
+    section h2 { font-size: 1.35rem; margin-bottom: 1rem; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .card p { font-size: 0.95rem; color: var(--text-secondary); }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: #EFF6FF;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      margin-top: 0.65rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      padding: 2rem 0 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Azm Ali</h1>
+      <p class="subtitle">
+        BS Computer Science Student at University of Education, Lahore · Building full-stack web apps, ML forecasting pipelines, and RAG-powered tools.
+      </p>
+      <nav class="links">
+        <a href="https://github.com/manutdazm10-dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="YOUR-CV-LINK.pdf" target="_blank" rel="noopener">CV / Resume</a>
+        <a href="https://cal.com/YOUR-BOOKING-LINK" target="_blank" rel="noopener" class="primary">Book a Call</a>
+      </nav>
+    </header>
+
+    <section id="building">
+      <h2>What I Am Building</h2>
+      <div class="card">
+        <h3>Retail POS & Sales Forecasting System (FYP)</h3>
+        <p>Web-based supermarket billing and inventory system featuring barcode scanning, relational SQL storage, Poisson GBDT sales forecasting, and a LangChain/RAG assistant via OpenRouter.</p>
+        <span class="tag">Laravel · SQL · Python · RAG</span>
+      </div>
+      <div class="card">
+        <h3>StudyGround — CS & ML Study Coach</h3>
+        <p>Source-grounded study coach agent designed to index course notes and keep study answers anchored to verified material.</p>
+        <span class="tag">Python · Indexing · AI Agents</span>
+      </div>
+    </section>
+
+    <section id="capstone">
+      <h2>Capstone & Future Posts</h2>
+      <div class="card">
+        <h3>FlyRank ML/AI Internship Capstone (In Progress)</h3>
+        <p>Hybrid RAG retail and product assistant, plus weekly notebooks covering research framing, ML task framing, and signal audits.</p>
+        <span class="tag">Coming Soon</span>
+      </div>
+      <div class="card">
+        <h3>Writing & Engineering Notes</h3>
+        <p>Future posts on preventing data leakage in time-series forecasting, building reliable RAG pipelines, and deployment walkthroughs will live here.</p>
+        <span class="tag">Notes</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Azm Ali · Lahore, Pakistan</p>
+    </footer>
+  </div>
+</body>
+</html>
